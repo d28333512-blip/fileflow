@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FILEFLOW PRO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="bg"></div>
+  
+  <div class="layout">
+  
+      <!-- ЛЕВАЯ ЧАСТЬ -->
+      <div class="main">
+  
+          <section class="section hero" id="hero">
+              <h1 class="title">FILEFLOW</h1>
+              <p class="subtitle">PNG • JPG • WEBP Converter</p>
+              <button class="start-btn" onclick="scrollToSection('upload')">
+                  Start ↓
+              </button>
+          </section>
+  
+          <section class="section upload" id="upload">
+  
+              <div class="drop-zone" id="dropZone">
+                  📁 Drop Image Here
+                  <input type="file" id="fileInput" hidden>
+              </div>
+  
+              <div class="info" id="info"></div>
+  
+          </section>
+  
+          <section class="section format-section">
+  
+              <h2>Choose Format</h2>
+  
+              <div class="formats">
+                  <button class="format" data-format="png">PNG</button>
+                  <button class="format" data-format="jpeg">JPG</button>
+                  <button class="format" data-format="webp">WEBP</button>
+              </div>
+  
+              <button id="convertBtn" class="convert-btn">Convert</button>
+  
+          </section>
+  
+          <section class="section result">
+  
+              <div class="progress-bar">
+                  <div id="progressFill"></div>
+              </div>
+  
+              <p id="progressText">Waiting...</p>
+  
+              <button id="downloadBtn" class="download-btn">Download</button>
+  
+          </section>
+  
+      </div>
+  
+   
+  
+  </div>
+  
+  <script src="script.js"></script>
+  
+  </body>
+</html>

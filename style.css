@@ -1,0 +1,168 @@
+/* Общие настройки для всего сайта */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    overflow-x: hidden;
+}
+
+/* Сетка сайта: левая часть главная, правая — история */
+/* Замените верхнюю часть стилей на этот блок */
+.layout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main {
+    width: 100%;
+    max-width: 650px; /* Сайт станет аккуратным и компактным */
+    margin: 0 auto;
+}
+
+
+/* Стили для секций */
+.section {
+    padding: 60px 0;
+    border-bottom: 1px solid #334155;
+}
+
+/* Приветственный экран */
+.hero {
+    text-align: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    background: linear-gradient(to right, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+.start-btn, .convert-btn, .download-btn {
+    margin-top: 30px;
+    padding: 12px 35px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #38bdf8;
+    color: #0f172a;
+    transition: 0.3s;
+}
+
+.start-btn:hover, .convert-btn:hover, .download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+}
+
+/* Зона для сброса картинок */
+.drop-zone {
+    border: 3px dashed #38bdf8;
+    padding: 60px;
+    text-align: center;
+    border-radius: 12px;
+    background-color: #1e293b;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.drop-zone:hover {
+    background-color: #273549;
+}
+
+.info {
+    margin-top: 15px;
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+/* Кнопки выбора формата */
+.formats {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.format {
+    flex: 1;
+    padding: 15px;
+    background: #1e293b;
+    border: 2px solid #334155;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.format:hover {
+    border-color: #38bdf8;
+}
+
+.format.active {
+    background: #38bdf8;
+    color: #0f172a;
+    border-color: #38bdf8;
+}
+
+/* Полоса загрузки */
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #1e293b;
+    border-radius: 5px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(to right, #38bdf8, #818cf8);
+    transition: width 0.1s;
+}
+
+#progressText {
+    margin-top: 10px;
+    color: #94a3b8;
+}
+
+/* Кнопка скачивания по умолчанию скрыта */
+.download-btn {
+    display: none;
+    background: #34d399;
+}
+
+/* Элементы списка истории */
+.history-item {
+    background: #0f172a;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    border-left: 3px solid #38bdf8;
+}
